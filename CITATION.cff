@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Code and synthetic data for energy-reserve-aware dispatch of electric vehicles in sampled two-area frequency control"
+version: "1.0.0"
+date-released: "2026-12-19"
+type: software
+authors:
+  - family-names: Phanrattanachai
+    given-names: Kritphon
+    orcid: "https://orcid.org/0000-0002-7882-8006"
+    affiliation: "Phetchabun Rajabhat University"
+  - family-names: Sonasang
+    given-names: Somchat
+    orcid: "https://orcid.org/0000-0002-3261-4547"
+    affiliation: "Nakhon Phanom University"
+  - family-names: Prabpal
+    given-names: Prakasit
+    orcid: "https://orcid.org/0000-0002-2252-744X"
+    affiliation: "Udon Thani Technical College"
+keywords:
+  - automatic generation control
+  - electric vehicles
+  - frequency regulation
+  - state of charge

@@ -1,0 +1,15 @@
+\begin{table}[!t]
+\caption{Experiment E. First three rows use exact telemetry. Remaining rows use 2 s old reports with signed bias in percentage points. Each policy uses 200 cases.}
+\label{tab:E}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Policy & $P_f$ & $J_a$ & $E$ & Hits& Kept (\%)\\\midrule
+Local & 29.579 & 0.8002 & 0.1115 & 0 & ---\\
+Sigmoid & 29.577 & 0.8014 & 0.2410 & 0 & 52.2\\
+Reserve & 29.575 & 0.8027 & 0.3376 & 0 & 85.2\\
+Direct -0.5 & 29.706 & 0.8082 & 0.3222 & 11 & 81.9\\
+Guard -0.5 & 29.576 & 0.8026 & 0.3151 & 0 & 76.6\\
+Direct +0.5 & 29.590 & 0.8046 & 0.3315 & 13 & 83.6\\
+Guard +0.5 & 29.576 & 0.8027 & 0.3232 & 0 & 79.7\\
+\bottomrule\end{tabular}\end{table}
