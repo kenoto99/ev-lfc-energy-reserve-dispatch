@@ -1,9 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
 title: "Code and synthetic data for energy-reserve-aware dispatch of electric vehicles in sampled two-area frequency control"
-version: "1.0.0"
-date-released: "2026-12-19"
+version: "1.0.1"
+date-released: "2026-12-20"
 type: software
+license: MIT
 authors:
   - family-names: Phanrattanachai
     given-names: Kritphon

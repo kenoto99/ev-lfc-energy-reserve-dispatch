@@ -31,4 +31,4 @@ The manuscript sources and the internal review notes are not part of this archiv
 `old_verify.csv` is an archived negative control and is expected to fail its final assertion.
 
 ## Citation
-See `CITATION.cff`. The version archived on Zenodo carries the DOI shown in the repository badge once the release is published.
+Released under the MIT License (see `LICENSE`). See `CITATION.cff`. The version archived on Zenodo carries the DOI shown in the repository badge once the release is published.
