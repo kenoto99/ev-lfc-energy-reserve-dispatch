@@ -1,4 +1,4 @@
-# P21: simpler SOC-based comparators (V13, Section 9.5, Table 9)
+# P21: simpler SOC-based comparators (main article, Section 4.5; Supplement S6)
 
 Run from repro/P21 after P17 has produced fine.csv (needs g++ C++17, numpy, pandas):
 
@@ -10,4 +10,4 @@ exact-telemetry draws of Experiment I (seed 598120, 5 ms, eta 0.95) and asserts 
 reproduces the archived rows. Paired intervals use seed 598121 and 10,000 resamples as in P17 and P20.
 Outputs: comp_summary.csv, comp_paired.csv, ../../tabComp.tex. Thresholds 0.30 and 0.40 give identical
 results on these draws (initial SOC 0.205, 0.5 or 0.795: 83, 82 and 75 draws), so tabComp.tex lists 0.30 only.
-Add the line to rebuild.sh and the new files to SHA256SUMS when merging into the main package.
+The run is part of rebuild.sh.

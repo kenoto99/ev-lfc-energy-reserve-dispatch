@@ -1,6 +1,7 @@
 #!/bin/bash
 set -eu
 export OPENBLAS_NUM_THREADS=1
+export MATPLOTLIBRC="$PWD/matplotlibrc"
 for dir in P6 P7; do
  (cd repro/$dir
  g++ -O3 -std=c++17 -fPIC -shared plant.cpp -o plant.so
@@ -19,3 +20,5 @@ python tables.py
 (cd repro/P19 && g++ -std=c++17 -O3 -fPIC -shared ../P17/plant.cpp -o plant.so && python verify.py && python sensitivity.py)
 (cd repro/P20 && python slope_sensitivity.py)
 (cd repro/P21 && python comparators.py)
+(cd repro/P22 && cp ../P17/run.py . && g++ -std=c++17 -O3 -fPIC -shared ../P17/plant.cpp -o plant.so && python local_only.py)
+python main_figures.py . .

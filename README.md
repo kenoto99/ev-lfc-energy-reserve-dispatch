@@ -6,7 +6,7 @@ Simulation code, synthetic scenario inputs, scenario-level outputs and table/fig
 
 ## Requirements
 g++ with C++17, Python 3 with numpy, scipy, pandas and matplotlib. Compiler and library versions can affect random
-sequences and numerical tolerances. Run in a clean copy: `sha256sum -c SHA256SUMS`, then `bash rebuild.sh`.
+sequences and numerical tolerances. Use GNU g++: Clang with libc++, the default on macOS, produces a different noise sequence. Run in a clean copy: `sha256sum -c SHA256SUMS`, then `bash rebuild.sh`.
 
 ## Layout
 | Folder | Content |
@@ -22,8 +22,10 @@ sequences and numerical tolerances. Run in a clean copy: `sha256sum -c SHA256SUM
 | repro/P19 | Step-size and classification checks |
 | repro/P20 | Slope sensitivity of the adapted sigmoid (slopes 5, 10, 20) |
 | repro/P21 | Threshold and linear-ramp comparators on the same 240 draws |
+| repro/P22 | Local-only control (no remote dispatch) on the same 240 draws |
 
 Root scripts `tables.py`, `plots.py`, `extras.py` and `reference.py` write the `tab*.tex` tables and the figure PDFs from the numerical outputs.
+`main_figures.py` runs last and writes Figures 1 to 3 of the main article. `matplotlibrc` sets the serif typeface of all figures.
 Further notes per experiment are in each folder (for example `repro/P20/README_P20.md` and `repro/P21/README_P21.md`).
 
 ## What is not included
