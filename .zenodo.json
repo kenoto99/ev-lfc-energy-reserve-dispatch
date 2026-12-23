@@ -2,7 +2,7 @@
   "title": "Code and synthetic data for energy-reserve-aware dispatch of electric vehicles in sampled two-area frequency control",
   "upload_type": "software",
   "license": "MIT",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Simulation code, synthetic scenario inputs, scenario-level outputs and table and figure scripts for the manuscript Energy-Reserve-Aware Dispatch of Electric Vehicles for Sampled Two-Area Frequency Control.",
   "creators": [
     {"name": "Phanrattanachai, Kritphon", "affiliation": "Phetchabun Rajabhat University", "orcid": "0000-0002-7882-8006"},

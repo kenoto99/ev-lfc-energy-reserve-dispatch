@@ -21,4 +21,5 @@ python tables.py
 (cd repro/P20 && python slope_sensitivity.py)
 (cd repro/P21 && python comparators.py)
 (cd repro/P22 && cp ../P17/run.py . && g++ -std=c++17 -O3 -fPIC -shared ../P17/plant.cpp -o plant.so && python local_only.py)
+(cd repro/P23 && g++ -std=c++17 -O3 -fPIC -shared plant_workload.cpp -o plant.so && python workload.py)
 python main_figures.py . .
