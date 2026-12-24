@@ -22,4 +22,5 @@ python tables.py
 (cd repro/P21 && python comparators.py)
 (cd repro/P22 && cp ../P17/run.py . && g++ -std=c++17 -O3 -fPIC -shared ../P17/plant.cpp -o plant.so && python local_only.py)
 (cd repro/P23 && g++ -std=c++17 -O3 -fPIC -shared plant_workload.cpp -o plant.so && python workload.py)
+(cd repro/P24 && g++ -std=c++17 -O3 -fPIC -shared plant_matched.cpp -o plant.so && python matched.py && python figures.py .)
 python main_figures.py . .
