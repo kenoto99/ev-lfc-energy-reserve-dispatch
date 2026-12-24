@@ -25,6 +25,7 @@ sequences and numerical tolerances. Use GNU g++: Clang with libc++, the default 
 | repro/P22 | Local-only control (no remote dispatch) on the same 240 draws |
 | repro/P23 | Experiment J (generator workload, matched service, continuous initial SOC; seeds 598130 to 598133) |
 | repro/P24 | Experiment K (policies at matched EV throughput, reserve and delay screens; seeds 598140 to 598143) |
+| repro/P25 | Experiment L (unequal areas, local gain by remote share; seeds 598150 to 598152) |
 
 Root scripts `tables.py`, `plots.py`, `extras.py` and `reference.py` write the `tab*.tex` tables and the figure PDFs from the numerical outputs.
 `main_figures.py` runs last and writes Figures 1 to 3 of the main article. `matplotlibrc` sets the serif typeface of all figures.
